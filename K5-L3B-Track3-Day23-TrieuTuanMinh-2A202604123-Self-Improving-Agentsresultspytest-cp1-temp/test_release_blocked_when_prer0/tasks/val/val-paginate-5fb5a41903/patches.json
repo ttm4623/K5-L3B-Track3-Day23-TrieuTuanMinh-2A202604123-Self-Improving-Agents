@@ -1,5 +1,0 @@
-{
-  "minimal": "def paginate_invoices_5fb5a41903(items, offset=0, size=31):\n    \"\"\"Repair operation for the generated input contract.\"\"\"\n    return list(items[offset:offset+size])\n",
-  "overcautious": "def paginate_invoices_5fb5a41903(items, offset=0, size=31):\n    \"\"\"Repair operation for the generated input contract.\"\"\"\n    if not items: raise ValueError('empty')\n    if offset < 0: raise ValueError('offset')\n    return list(items[offset:offset+size])\n",
-  "robust": "def paginate_invoices_5fb5a41903(items, offset=0, size=31):\n    \"\"\"Repair operation for the generated input contract.\"\"\"\n    if offset < 0: raise ValueError('offset')\n    return list(items[offset:offset+size])\n"
-}

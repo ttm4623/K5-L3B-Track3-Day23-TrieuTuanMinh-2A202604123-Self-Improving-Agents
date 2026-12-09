@@ -1,5 +1,0 @@
-{
-  "minimal": "def dedupe_sensor_readings_ff521e2b25(items, reverse=False, *, ignored='reserved_74'):\n    \"\"\"Repair operation for the generated input contract.\"\"\"\n    items = [item for item in items if item != ignored]\n    return list(dict.fromkeys(items))[::-1] if reverse else list(dict.fromkeys(items))\n",
-  "overcautious": "def dedupe_sensor_readings_ff521e2b25(items, reverse=False, *, ignored='reserved_74'):\n    \"\"\"Repair operation for the generated input contract.\"\"\"\n    items = [item for item in items if item != ignored]\n    seen = []\n    for item in items:\n        if item not in seen: seen.append(item)\n    return seen[::-1] if reverse else seen\n",
-  "robust": "def dedupe_sensor_readings_ff521e2b25(items, reverse=False, *, ignored='reserved_74'):\n    \"\"\"Repair operation for the generated input contract.\"\"\"\n    items = [item for item in items if item != ignored]\n    seen = []\n    for item in items:\n        if item not in seen: seen.append(item)\n    return seen[::-1] if reverse else seen\n"
-}

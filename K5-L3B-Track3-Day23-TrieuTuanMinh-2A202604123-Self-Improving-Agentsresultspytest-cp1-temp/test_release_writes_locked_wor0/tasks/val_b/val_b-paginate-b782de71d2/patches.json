@@ -1,5 +1,0 @@
-{
-  "minimal": "def paginate_log_lines_b782de71d2(items, offset=0, size=77):\n    \"\"\"Repair operation for the generated input contract.\"\"\"\n    return list(items[offset:offset+size])\n",
-  "overcautious": "def paginate_log_lines_b782de71d2(items, offset=0, size=77):\n    \"\"\"Repair operation for the generated input contract.\"\"\"\n    if not items: raise ValueError('empty')\n    if offset < 0: raise ValueError('offset')\n    return list(items[offset:offset+size])\n",
-  "robust": "def paginate_log_lines_b782de71d2(items, offset=0, size=77):\n    \"\"\"Repair operation for the generated input contract.\"\"\"\n    if offset < 0: raise ValueError('offset')\n    return list(items[offset:offset+size])\n"
-}

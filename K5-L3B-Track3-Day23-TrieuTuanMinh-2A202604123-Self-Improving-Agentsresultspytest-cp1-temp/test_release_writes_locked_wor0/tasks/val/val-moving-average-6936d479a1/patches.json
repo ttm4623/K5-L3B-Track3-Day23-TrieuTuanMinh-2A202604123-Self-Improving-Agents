@@ -1,5 +1,0 @@
-{
-  "minimal": "def moving_average_log_lines_6936d479a1(items, window=61):\n    \"\"\"Repair operation for the generated input contract.\"\"\"\n    return [sum(items[i:i+window])/window for i in range(len(items)-window+1)]\n",
-  "overcautious": "def moving_average_log_lines_6936d479a1(items, window=61):\n    \"\"\"Repair operation for the generated input contract.\"\"\"\n    if not 0 < window <= len(items): raise ValueError('window')\n    return [sum(items[i:i+window])/window for i in range(len(items)-window+1)]\n",
-  "robust": "def moving_average_log_lines_6936d479a1(items, window=61):\n    \"\"\"Repair operation for the generated input contract.\"\"\"\n    if not 0 < window <= len(items): raise ValueError('window')\n    return [sum(items[i:i+window])/window for i in range(len(items)-window+1)]\n"
-}
