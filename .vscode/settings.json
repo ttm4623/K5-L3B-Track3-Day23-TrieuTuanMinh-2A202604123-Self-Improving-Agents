@@ -1,3 +1,18 @@
 {
-    "python-envs.defaultEnvManager": "ms-python.python:system"
+    "python-envs.defaultEnvManager": "ms-python.python:venv",
+    "python.defaultInterpreterPath": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
+    "python.terminal.activateEnvironment": true,
+
+    "terminal.integrated.defaultProfile.windows": "PowerShell (lab)",
+    "terminal.integrated.profiles.windows": {
+        "PowerShell (lab)": {
+            "source": "PowerShell",
+            "args": ["-NoExit", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}\\.venv\\Scripts\\Activate.ps1"]
+        }
+    },
+    "terminal.integrated.env.windows": {
+        "PYTEST_DEBUG_TEMPROOT": "${env:LOCALAPPDATA}\\pytest-tmp"
+    },
+
+    "files.eol": "\n"
 }

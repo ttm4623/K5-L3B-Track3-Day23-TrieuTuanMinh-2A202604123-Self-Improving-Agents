@@ -1,4 +1,5 @@
 from dataclasses import dataclass
+import json
 
 
 class SplitError(ValueError):
@@ -23,7 +24,16 @@ def load_dev_trace(path: str) -> list[dict]:
 
     Xem docs/GUIDE.md § CP1, docs/CONTRACTS.md § Tác vụ và trace.
     """
-    raise NotImplementedError("TODO T1: load_dev_trace")
+    rows = []
+    with open(path, "r", encoding="utf-8") as stream:
+        for line in stream:
+            if not line.strip():
+                continue
+            row = json.loads(line)
+            if not isinstance(row, dict) or row.get("split") != "dev":
+                raise SplitError("Trace phải chứa split=dev")
+            rows.append(row)
+    return rows
 
 
 def cluster_failures(rows: list[dict], min_size: int = 3) -> list[Cluster]:
@@ -38,4 +48,55 @@ def cluster_failures(rows: list[dict], min_size: int = 3) -> list[Cluster]:
 
     Xem docs/GUIDE.md § CP1, docs/CONTRACTS.md § Hàm học viên.
     """
-    raise NotImplementedError("TODO T1: cluster_failures")
+    if type(min_size) is not int or min_size < 1:
+        raise ValueError("min_size phải là số nguyên lớn hơn hoặc bằng 1")
+
+    grouped: dict[str, dict] = {}
+
+    for row in rows:
+        if not isinstance(row, dict) or row.get("split") != "dev":
+            raise SplitError("Trace phải chứa split=dev")
+        if row.get("passed") is not False:
+            continue
+
+        family = row.get("family")
+        failed_tags = row.get("failed_tags")
+        if not isinstance(family, str) or not family:
+            continue
+        if not isinstance(failed_tags, list) or not failed_tags:
+            continue
+
+        tag = failed_tags[0]
+        if not isinstance(tag, str) or not tag:
+            continue
+
+        key = f"{family}:{tag}"
+        group = grouped.setdefault(key, {"task_ids": [], "evidence": []})
+        task_id = row.get("task_id")
+        if isinstance(task_id, str) and task_id and task_id not in group["task_ids"]:
+            group["task_ids"].append(task_id)
+
+        events = row.get("events")
+        if isinstance(events, list):
+            for event in events:
+                if isinstance(event, dict) and event.get("type") == "test_result":
+                    if isinstance(task_id, str) and task_id:
+                        group["evidence"].append({
+                            "task_id": task_id,
+                            "split": "dev",
+                            "event": event,
+                        })
+
+    clusters = []
+    for key, group in grouped.items():
+        task_ids = group["task_ids"]
+        evidence = group["evidence"]
+        if len(task_ids) >= min_size and len(evidence) >= 2:
+            clusters.append(Cluster(
+                key=key,
+                task_ids=task_ids,
+                evidence=evidence,
+                hypothesis="",
+                split="dev",
+            ))
+    return clusters
