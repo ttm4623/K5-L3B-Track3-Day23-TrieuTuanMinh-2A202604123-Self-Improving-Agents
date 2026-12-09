@@ -1,0 +1,11 @@
+{
+  "edge_tags": [
+    "edge_bounds"
+  ],
+  "family": "paginate",
+  "function_name": "paginate_invoices_5fb5a41903",
+  "protected": false,
+  "source_id": "source-029",
+  "split": "val",
+  "task_id": "val-paginate-5fb5a41903"
+}

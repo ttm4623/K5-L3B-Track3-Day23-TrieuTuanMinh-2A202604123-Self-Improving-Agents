@@ -1,0 +1,11 @@
+{
+  "edge_tags": [
+    "edge_unicode"
+  ],
+  "family": "normalize_name",
+  "function_name": "normalize_name_sensor_readings_ce7dc18bfe",
+  "protected": false,
+  "source_id": "source-070",
+  "split": "val_b",
+  "task_id": "val_b-normalize-name-ce7dc18bfe"
+}

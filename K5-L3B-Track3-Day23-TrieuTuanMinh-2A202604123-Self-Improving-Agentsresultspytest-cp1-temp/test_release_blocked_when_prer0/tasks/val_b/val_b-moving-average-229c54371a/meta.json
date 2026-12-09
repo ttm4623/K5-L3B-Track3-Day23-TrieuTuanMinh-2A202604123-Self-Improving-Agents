@@ -1,0 +1,11 @@
+{
+  "edge_tags": [
+    "edge_window"
+  ],
+  "family": "moving_average",
+  "function_name": "moving_average_invoices_229c54371a",
+  "protected": false,
+  "source_id": "source-065",
+  "split": "val_b",
+  "task_id": "val_b-moving-average-229c54371a"
+}

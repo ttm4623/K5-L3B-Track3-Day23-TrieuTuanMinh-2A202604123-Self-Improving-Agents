@@ -1,0 +1,11 @@
+{
+  "edge_tags": [
+    "edge_rounding"
+  ],
+  "family": "round_money",
+  "function_name": "round_money_invoices_03b735cf9e",
+  "protected": false,
+  "source_id": "source-069",
+  "split": "val_b",
+  "task_id": "val_b-round-money-03b735cf9e"
+}

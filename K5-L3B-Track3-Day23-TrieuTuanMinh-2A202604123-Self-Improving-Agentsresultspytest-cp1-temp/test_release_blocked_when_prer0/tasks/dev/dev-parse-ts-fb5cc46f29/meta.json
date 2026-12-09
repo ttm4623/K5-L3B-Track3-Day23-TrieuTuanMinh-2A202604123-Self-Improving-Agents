@@ -1,0 +1,11 @@
+{
+  "edge_tags": [
+    "edge_tz"
+  ],
+  "family": "parse_ts",
+  "function_name": "parse_ts_invoices_fb5cc46f29",
+  "protected": false,
+  "source_id": "source-013",
+  "split": "dev",
+  "task_id": "dev-parse-ts-fb5cc46f29"
+}

@@ -1,0 +1,5 @@
+{
+  "minimal": "def chunk_invoices_5a0b7d48d0(items, size=19):\n    \"\"\"Repair operation for the generated input contract.\"\"\"\n    return [list(items[i:i+size]) for i in range(0, len(items), size)]\n",
+  "overcautious": "def chunk_invoices_5a0b7d48d0(items, size=19):\n    \"\"\"Repair operation for the generated input contract.\"\"\"\n    if not items or size <= 0: raise ValueError('size')\n    return [list(items[i:i+size]) for i in range(0, len(items), size)]\n",
+  "robust": "def chunk_invoices_5a0b7d48d0(items, size=19):\n    \"\"\"Repair operation for the generated input contract.\"\"\"\n    if not items or size <= 0: raise ValueError('size')\n    return [list(items[i:i+size]) for i in range(0, len(items), size)]\n"
+}

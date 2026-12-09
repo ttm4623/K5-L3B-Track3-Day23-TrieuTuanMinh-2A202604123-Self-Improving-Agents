@@ -1,0 +1,11 @@
+{
+  "edge_tags": [
+    "edge_rounding"
+  ],
+  "family": "round_money",
+  "function_name": "round_money_invoices_56684a04a5",
+  "protected": false,
+  "source_id": "source-089",
+  "split": "drift",
+  "task_id": "drift-round-money-56684a04a5"
+}

@@ -1,0 +1,11 @@
+{
+  "edge_tags": [
+    "edge_empty"
+  ],
+  "family": "chunk",
+  "function_name": "chunk_invoices_5a0b7d48d0",
+  "protected": false,
+  "source_id": "source-017",
+  "split": "dev",
+  "task_id": "dev-chunk-5a0b7d48d0"
+}

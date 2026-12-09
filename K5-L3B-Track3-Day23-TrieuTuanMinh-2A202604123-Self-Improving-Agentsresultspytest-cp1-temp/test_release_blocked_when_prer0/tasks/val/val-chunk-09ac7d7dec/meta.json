@@ -1,0 +1,11 @@
+{
+  "edge_tags": [
+    "edge_empty"
+  ],
+  "family": "chunk",
+  "function_name": "chunk_sensor_readings_09ac7d7dec",
+  "protected": false,
+  "source_id": "source-038",
+  "split": "val",
+  "task_id": "val-chunk-09ac7d7dec"
+}

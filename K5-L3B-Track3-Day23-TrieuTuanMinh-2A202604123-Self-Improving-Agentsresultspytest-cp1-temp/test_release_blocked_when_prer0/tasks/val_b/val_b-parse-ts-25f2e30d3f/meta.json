@@ -1,0 +1,11 @@
+{
+  "edge_tags": [
+    "edge_tz"
+  ],
+  "family": "parse_ts",
+  "function_name": "parse_ts_orders_25f2e30d3f",
+  "protected": false,
+  "source_id": "source-068",
+  "split": "val_b",
+  "task_id": "val_b-parse-ts-25f2e30d3f"
+}

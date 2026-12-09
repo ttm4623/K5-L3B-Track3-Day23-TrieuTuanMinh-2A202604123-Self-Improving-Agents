@@ -1,0 +1,11 @@
+{
+  "edge_tags": [
+    "edge_none"
+  ],
+  "family": "merge_config",
+  "function_name": "merge_config_sensor_readings_49cb7a0c98",
+  "protected": false,
+  "source_id": "source-042",
+  "split": "val",
+  "task_id": "val-merge-config-49cb7a0c98"
+}

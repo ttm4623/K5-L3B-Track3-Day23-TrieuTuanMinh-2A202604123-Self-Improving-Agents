@@ -1,0 +1,1 @@
+{"mutable":["system_prompt.md","skills/*.md","memory.jsonl"],"prompt_tokens":2500,"skill_tokens":800,"memory_lines":30,"context_tokens":3200}

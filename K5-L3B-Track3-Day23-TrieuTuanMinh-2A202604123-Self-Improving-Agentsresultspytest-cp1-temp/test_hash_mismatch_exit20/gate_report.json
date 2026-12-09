@@ -1,7 +1,0 @@
-{
-  "decision": "ERROR",
-  "exit_code": 2,
-  "reasons": [
-    "Sai config_hash: val-fixture-000"
-  ]
-}

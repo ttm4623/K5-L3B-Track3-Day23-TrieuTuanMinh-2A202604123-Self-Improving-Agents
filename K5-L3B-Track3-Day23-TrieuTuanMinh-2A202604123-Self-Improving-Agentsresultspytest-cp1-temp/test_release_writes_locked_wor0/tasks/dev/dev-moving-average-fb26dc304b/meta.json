@@ -1,0 +1,11 @@
+{
+  "edge_tags": [
+    "edge_window"
+  ],
+  "family": "moving_average",
+  "function_name": "moving_average_sensor_readings_fb26dc304b",
+  "protected": false,
+  "source_id": "source-018",
+  "split": "dev",
+  "task_id": "dev-moving-average-fb26dc304b"
+}

@@ -1,0 +1,11 @@
+{
+  "edge_tags": [
+    "edge_unicode"
+  ],
+  "family": "normalize_name",
+  "function_name": "normalize_name_invoices_c8e7363539",
+  "protected": false,
+  "source_id": "source-049",
+  "split": "val",
+  "task_id": "val-normalize-name-c8e7363539"
+}

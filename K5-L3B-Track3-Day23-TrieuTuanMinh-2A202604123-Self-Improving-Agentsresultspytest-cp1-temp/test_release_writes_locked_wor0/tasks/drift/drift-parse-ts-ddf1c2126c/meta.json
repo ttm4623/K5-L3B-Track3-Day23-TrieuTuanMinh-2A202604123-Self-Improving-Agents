@@ -1,0 +1,11 @@
+{
+  "edge_tags": [
+    "edge_tz"
+  ],
+  "family": "parse_ts",
+  "function_name": "parse_ts_orders_ddf1c2126c",
+  "protected": false,
+  "source_id": "source-088",
+  "split": "drift",
+  "task_id": "drift-parse-ts-ddf1c2126c"
+}

@@ -1,0 +1,11 @@
+{
+  "edge_tags": [
+    "edge_rounding"
+  ],
+  "family": "round_money",
+  "function_name": "round_money_orders_5f2bccfabe",
+  "protected": false,
+  "source_id": "source-032",
+  "split": "val",
+  "task_id": "val-round-money-5f2bccfabe"
+}
