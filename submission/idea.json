@@ -1,8 +1,11 @@
 {
-  "target_cluster": "_(điền)_",
-  "hypothesis": "_(điền)_",
-  "lesson": "_(điền)_",
-  "evidence_task_ids": [],
-  "predicted_delta_pp": null,
-  "predicted_token_change_pct": null
+  "target_cluster": "chunk:edge_empty",
+  "hypothesis": "Trace cho thấy ba tác vụ chunk đều qua visible nhưng evaluator trượt edge_empty. Source chỉ lặp qua các đoạn đủ size nên bỏ batch cuối chưa đủ size; đồng thời cần kiểm tra rõ input rỗng và size không dương.",
+  "lesson": "Reject empty input and nonpositive batch sizes. Keep the final partial batch.",
+  "evidence_task_ids": [
+    "dev-chunk-50ce085b3a",
+    "dev-chunk-5a0b7d48d0"
+  ],
+  "predicted_delta_pp": 7.5,
+  "predicted_token_change_pct": 8.0
 }
