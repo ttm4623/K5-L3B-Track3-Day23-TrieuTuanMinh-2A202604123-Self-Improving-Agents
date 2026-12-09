@@ -5,7 +5,7 @@
 | Mục | Ghi nhận |
 |---|---|
 | Mode và model thực dùng | _(điền)_ |
-| Lý do chọn ngưỡng trước val | _(điền)_ |
+| Lý do chọn ngưỡng trước val | Dùng ngưỡng mẫu ở BENCHMARK: cần tăng ròng ít nhất 4/40 (+10 điểm phần trăm), tối đa 2 bài hỏng và không làm hỏng bài protected/critical; giới hạn tăng token ở 20% để tránh phình context. Giữ require_significance=false, alpha=0,10 để báo cáo p-value và CI nhưng không biến ý nghĩa thống kê thành ngưỡng cứng với 40 cặp. Chốt các ngưỡng này trước khi tạo ứng viên hoặc xem kết quả val. |
 | Có dùng ứng viên mẫu hoặc sửa tay không | _(điền)_ |
 
 ## Bảng từ bằng chứng
