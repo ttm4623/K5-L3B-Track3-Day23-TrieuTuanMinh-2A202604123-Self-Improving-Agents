@@ -1,0 +1,7 @@
+{
+  "decision": "ERROR",
+  "exit_code": 2,
+  "reasons": [
+    "Trace trùng task_id: val-fixture-000"
+  ]
+}

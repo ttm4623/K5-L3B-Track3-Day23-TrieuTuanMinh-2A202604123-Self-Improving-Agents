@@ -1,0 +1,7 @@
+{
+  "decision": "ERROR",
+  "exit_code": 2,
+  "reasons": [
+    "Mode, model, seed hoặc run_id không đồng nhất"
+  ]
+}

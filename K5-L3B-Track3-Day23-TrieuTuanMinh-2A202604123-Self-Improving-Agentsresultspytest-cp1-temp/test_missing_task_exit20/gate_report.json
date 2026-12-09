@@ -1,0 +1,7 @@
+{
+  "decision": "ERROR",
+  "exit_code": 2,
+  "reasons": [
+    "Tập task_id của trace thiếu hoặc thừa so với lock"
+  ]
+}
